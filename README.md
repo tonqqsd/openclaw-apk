@@ -1,6 +1,6 @@
 # OpenClaw APK
 
-这是我自行编译的 `openclaw.apk` 发布仓库。
+这是 `openclaw.apk` 的发布仓库。
 
 ## 当前版本
 
@@ -18,7 +18,7 @@
 ## 发布说明
 
 ### v2026.3.14
-- 本地编译产物
+- Android 构建产物
 - Android 安装包：`openclaw.apk`
 - 适合通过 GitHub Release 分发，不再把大 APK 常驻在仓库主分支
 
@@ -28,5 +28,5 @@
 
 ## 说明
 
-- 该 APK 为我本地编译产物。
-- 后续如有新版本，会继续按 Release 方式发布。
+- 该 APK 通过 Release 方式分发。
+- 后续版本会继续按 Release 方式发布。
